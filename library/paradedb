@@ -3,8 +3,8 @@ Maintainers: Isaac Van Doren <isaac@paradedb.com> (@isaacvando),
              Ming Ying <ming@paradedb.com> (@rebasedming)
 Architectures: amd64, arm64v8
 GitRepo: https://github.com/paradedb/paradedb.git
-GitFetch: refs/heads/fix/official-image-pgvector
-GitCommit: 06000ffc52c25e75b46fa649e96e3572f115ad13
+GitFetch: refs/heads/main
+GitCommit: b3cf3977bd8753166e0338d4ad7f22d1295c9533
 
 Tags: 0.28.0-pg18, v0.28.0-pg18, 18-v0.28.0, pg18
 Directory: docker
