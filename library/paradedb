@@ -6,10 +6,6 @@ GitRepo: https://github.com/paradedb/paradedb.git
 GitFetch: refs/heads/main
 GitCommit: b3cf3977bd8753166e0338d4ad7f22d1295c9533
 
-Tags: 0.28.0-pg18, v0.28.0-pg18, 18-v0.28.0, pg18
-Directory: docker
-File: Dockerfile.official-18
-
 Tags: latest, 0.28.0, 0.28.0-pg19, v0.28.0, v0.28.0-pg19, 19-v0.28.0, pg19
 Directory: docker
 File: Dockerfile.official-19
